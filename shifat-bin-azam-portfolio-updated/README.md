@@ -9,7 +9,7 @@ A responsive, dark editorial-style portfolio built with Next.js, TypeScript and 
 - Custom responsive CSS
 
 ## Run locally
-Use Node.js 20 or newer:
+Use Node.js 20.9 or newer:
 
 ```bash
 npm install
